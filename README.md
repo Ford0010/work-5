@@ -1,3 +1,1 @@
-# Smart Web Project
-
-<h1>Welcome!</h1>
+# Final Project 2026
